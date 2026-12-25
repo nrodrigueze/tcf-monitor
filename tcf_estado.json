@@ -3,49 +3,49 @@
     "estado": "SIN_EVENTO",
     "fechas": [],
     "detalle": "Sin aperturas de registro pendientes detectadas",
-    "ts": "2026-12-25T03:50:12.759198",
+    "ts": "2026-12-25T11:14:06.878750",
     "sesiones": []
   },
   "AF Victoria": {
     "estado": "SIN_EVENTO",
     "fechas": [],
     "detalle": "Sin aperturas de registro pendientes detectadas",
-    "ts": "2026-12-25T03:50:20.298676",
+    "ts": "2026-12-25T11:14:14.354434",
     "sesiones": []
   },
   "AF Toronto": {
-    "estado": "BLOQUEADO",
+    "estado": "VERIFICAR",
     "fechas": [],
-    "detalle": "Sitio bloqueó el acceso. Verificar manualmente.",
-    "ts": "2026-12-25T03:50:26.649550",
+    "detalle": "Sin fechas detectadas — verificar manualmente",
+    "ts": "2026-12-25T11:14:20.939582",
     "sesiones": []
   },
   "AF Calgary": {
     "estado": "VERIFICAR",
     "fechas": [],
     "detalle": "Sin señales claras — verificar manualmente",
-    "ts": "2026-12-25T03:50:45.090572",
+    "ts": "2026-12-25T11:14:29.569164",
     "sesiones": []
   },
   "AF Edmonton": {
     "estado": "VERIFICAR",
     "fechas": [],
     "detalle": "Sin señales claras — verificar manualmente",
-    "ts": "2026-12-25T03:50:49.441728",
+    "ts": "2026-12-25T11:14:34.345464",
     "sesiones": []
   },
   "Ashton Testing Services": {
     "estado": "VERIFICAR",
     "fechas": [],
     "detalle": "Sin sesiones detectadas — verificar manualmente",
-    "ts": "2026-12-25T03:50:53.939487",
+    "ts": "2026-12-25T11:14:39.047856",
     "sesiones": []
   },
   "GB Language Centre": {
     "estado": "VERIFICAR",
     "fechas": [],
     "detalle": "Página renderiza con JS; verificar manualmente en gblc.ca",
-    "ts": "2026-12-25T03:51:01.699058",
+    "ts": "2026-12-25T11:14:44.168639",
     "sesiones": []
   }
 }
