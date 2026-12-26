@@ -1,51 +1,51 @@
 {
   "AF Vancouver": {
-    "estado": "BLOQUEADO",
+    "estado": "SIN_EVENTO",
     "fechas": [],
-    "detalle": "Sitio bloqueó el acceso. Verificar manualmente en alliancefrancaise.ca",
-    "ts": "2026-12-26T03:48:03.180391",
+    "detalle": "Sin aperturas de registro pendientes detectadas",
+    "ts": "2026-12-26T10:43:31.566964",
     "sesiones": []
   },
   "AF Victoria": {
-    "estado": "BLOQUEADO",
+    "estado": "SIN_EVENTO",
     "fechas": [],
-    "detalle": "Sitio bloqueó el acceso. Verificar en afvictoria.ca/exams/tcf/",
-    "ts": "2026-12-26T03:48:18.993156",
+    "detalle": "Sin aperturas de registro pendientes detectadas",
+    "ts": "2026-12-26T10:43:39.026132",
     "sesiones": []
   },
   "AF Toronto": {
-    "estado": "BLOQUEADO",
+    "estado": "VERIFICAR",
     "fechas": [],
-    "detalle": "Sitio bloqueó el acceso. Verificar manualmente.",
-    "ts": "2026-12-26T03:48:34.686762",
+    "detalle": "Sin fechas detectadas — verificar manualmente",
+    "ts": "2026-12-26T10:43:46.450747",
     "sesiones": []
   },
   "AF Calgary": {
-    "estado": "BLOQUEADO",
+    "estado": "VERIFICAR",
     "fechas": [],
-    "detalle": "Sitio bloqueó el acceso. Verificar manualmente.",
-    "ts": "2026-12-26T03:48:53.488868",
+    "detalle": "Sin señales claras — verificar manualmente",
+    "ts": "2026-12-26T10:43:55.376756",
     "sesiones": []
   },
   "AF Edmonton": {
-    "estado": "BLOQUEADO",
+    "estado": "VERIFICAR",
     "fechas": [],
-    "detalle": "Sitio bloqueó el acceso. Verificar manualmente.",
-    "ts": "2026-12-26T03:49:08.736617",
+    "detalle": "Sin señales claras — verificar manualmente",
+    "ts": "2026-12-26T10:44:00.172163",
     "sesiones": []
   },
   "Ashton Testing Services": {
     "estado": "VERIFICAR",
     "fechas": [],
     "detalle": "Sin sesiones detectadas — verificar manualmente",
-    "ts": "2026-12-26T03:49:23.992418",
+    "ts": "2026-12-26T10:44:04.900032",
     "sesiones": []
   },
   "GB Language Centre": {
     "estado": "VERIFICAR",
     "fechas": [],
     "detalle": "Página renderiza con JS; verificar manualmente en gblc.ca",
-    "ts": "2026-12-26T03:49:30.119879",
+    "ts": "2026-12-26T10:44:10.707912",
     "sesiones": []
   }
 }
